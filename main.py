@@ -1,3 +1,4 @@
+
 import json
 import os
 from pydantic import BaseModel, Field, ConfigDict, field_validator
@@ -26,15 +27,18 @@ class Employee(BaseModel):
         return value
 
     @field_validator("employee_id")
-@classmethod
-def validate_employee_id(cls, value):
+    @classmethod
+    def validate_employee_id(cls, value):
 
-    if value <= 0:
-        raise ValueError("Employee ID must be positive")
+        if value <= 0:
+            raise ValueError("Employee ID must be positive")
 
-    return value
+        return value
+
 
 employees = []
+
+
 def save_employees():
 
     employee_data = [
@@ -46,6 +50,7 @@ def save_employees():
         json.dump(employee_data, file, indent=4)
 
     print("\nEmployee records saved successfully!")
+
 
 def load_employees():
 
@@ -64,16 +69,19 @@ def load_employees():
         except (json.JSONDecodeError, ValueError) as e:
             print("Error loading employee records:", e)
 
+
 def add_employee():
 
     try:
         print("\n--- Add New Employee ---")
 
         employee_id = int(input("Enter Employee ID: "))
+
         for employee in employees:
-        if employee.employee_id == employee_id:
-            print("\nEmployee ID already exists!")
-            return
+            if employee.employee_id == employee_id:
+                print("\nEmployee ID already exists!")
+                return
+
         name = input("Enter Employee Name: ")
         age = int(input("Enter Age: "))
         department = input("Enter Department: ")
@@ -148,8 +156,11 @@ def search_employee():
 
 
 # Main program execution
+
 def main():
+
     load_employees()
+
     while True:
 
         print("\n========== EMPLOYEE MANAGEMENT SYSTEM ==========")

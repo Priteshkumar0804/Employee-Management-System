@@ -6,5 +6,21 @@
         "department": "Procurement",
         "salary": 45000.0,
         "email": "riti@gmail.com"
+    },
+    {
+        "employee_id": 102,
+        "name": "Pritesh",
+        "age": 21,
+        "department": "Software",
+        "salary": 35000.0,
+        "email": "prit@gmail.com"
+    },
+    {
+        "employee_id": 103,
+        "name": "Ritikesh",
+        "age": 22,
+        "department": "Sales",
+        "salary": 30000.0,
+        "email": "ritikesh@gmail.com"
     }
 ]
