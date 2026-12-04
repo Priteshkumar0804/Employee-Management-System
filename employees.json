@@ -1,0 +1,10 @@
+[
+    {
+        "employee_id": 101,
+        "name": "Riti",
+        "age": 21,
+        "department": "Procurement",
+        "salary": 45000.0,
+        "email": "riti@gmail.com"
+    }
+]
